@@ -1,1 +1,1 @@
-Ciao , venerdi sono entrato su git
+Ciao , venerdi 13 nov sono entrato su git
